@@ -1,0 +1,13 @@
+OrderID,CustomerName,City,State,ProductCategory,Sales
+1001,Ravi,Hyderabad,Telangana,Electronics,25000
+1002,Priya,Bangalore,Karnataka,Clothing,1500
+1003,Ram,Chennai,Tamil Nadu,Electronics,18000
+1004,Anu,Hyderabad,Telangana,Books,800
+1005,,Mumbai,Maharashtra,Electronics,22000
+1006,Kiran,Bangalore,Karnataka,Clothing,2500
+1007,Sneha,Chennai,Tamil Nadu,Books,1200
+1008,Ajay,Hyderabad,Telangana,Electronics,30000
+1009,,Pune,Maharashtra,Clothing,1800
+1010,Divya,Bangalore,Karnataka,Books,900
+1003,Ram,Chennai,Tamil Nadu,Electronics,18000
+1008,Ajay,Hyderabad,Telangana,Electronics,30000
